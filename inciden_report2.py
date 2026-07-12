@@ -38,9 +38,9 @@ import oracledb
 # 1) AYARLAR - kendi ortamina gore doldur
 # ---------------------------------------------------------------------------
 
-ORACLE_DSN = "basdwh-scan.bupaacibadem.com.tr:1521/AHSBIPRD"          # TODO: gercek DSN
-ORACLE_USER = "QUALITY"                    # TODO
-ORACLE_PASSWORD = "qua49db_54"                            # TODO: env var'dan oku, koda yazma
+ORACLE_DSN = "xxx"          # TODO: gercek DSN
+ORACLE_USER = "xx"                    # TODO
+ORACLE_PASSWORD = "xxx"                            # TODO: env var'dan oku, koda yazma
 
 # Rapor klasor yapisi PPT'deki harici link ile ayni desende olmali:
 #   ...\ŞikayetRaporu\2026 YILI\<AY>\case_report-<AY>.xlsx

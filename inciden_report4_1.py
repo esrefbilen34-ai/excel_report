@@ -23,9 +23,9 @@ import oracledb
 # 1) AYARLAR - diger scriptlerinle AYNI degerleri kullan
 # ---------------------------------------------------------------------------
 
-ORACLE_DSN = "basdwh-scan.bupaacibadem.com.tr:1521/AHSBIPRD"          # TODO: gercek DSN
-ORACLE_USER = "QUALITY"                    # TODO
-ORACLE_PASSWORD = "qua49db_54"                            # TODO: env var'dan oku, koda yazma
+ORACLE_DSN = "xxxxx"          # TODO: gercek DSN
+ORACLE_USER = "xxx"                    # TODO
+ORACLE_PASSWORD = "xxxxx"                            # TODO: env var'dan oku, koda yazma
 
 RAPOR_KOK_KLASORU = Path(r"C:\Users\esref.bilen\Desktop\ŞikayetRaporu")
 ONCEKI_AY_XLSX = Path(r"C:\Users\esref.bilen\Desktop\ŞikayetRaporu\case_report-MAYIS.xlsx")   # TODO: diger scriptlerinle AYNI
